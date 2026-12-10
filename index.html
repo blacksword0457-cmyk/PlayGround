@@ -34,10 +34,11 @@
       <div class="steer-controls"><button class="control-btn steer" data-control="left"><span>‹</span><small>LEAN</small></button><button class="control-btn steer" data-control="right"><span>›</span><small>LEAN</small></button></div>
       <div class="throttle-controls"><button class="control-btn brake" data-control="brake"><span>Ⅱ</span><small>BRAKE</small></button><button class="control-btn gas" data-control="gas"><span>↗</span><small>THROTTLE</small></button></div>
     </div>
-    <button class="reset-btn" id="resetBtn" aria-label="Restart race">↺</button>
-    <div class="finish-panel" id="finishPanel"><div class="finish-badge">RACE COMPLETE</div><h2>THAT'S A<br><em>WRAP.</em></h2><p>Your time <strong id="finalTime">00:00.0</strong></p><button class="start-btn" id="againBtn"><span>RIDE AGAIN</span><b>↻</b></button></div>
+    <button class="reset-btn" id="resetBtn" type="button" aria-label="Restart race">↺</button>
+    <div class="finish-panel" id="finishPanel"><div class="finish-badge">RACE COMPLETE</div><h2>THAT'S A<br><em>WRAP.</em></h2><p>Your time <strong id="finalTime">00:00.0</strong></p><button class="start-btn" id="againBtn" type="button"><span>RIDE AGAIN</span><b>↻</b></button></div>
     <footer class="bottomline"><span>DIRTLINE <b>MX</b></span><span class="bottom-center"><i></i> KEEP IT ON THE TRACK</span><span>BUILT FOR THE <b>BRAVE</b></span></footer>
   </main>
+  <script>window.addEventListener('error',function(e){var t=document.getElementById('toast');if(t){t.textContent='ERROR: '+(e&&e.message?e.message:'Script failed');t.classList.add('show');t.style.color='#ff8a7a';t.style.opacity='1';}});window.addEventListener('unhandledrejection',function(e){var t=document.getElementById('toast');if(t){t.textContent='ERROR: '+((e&&e.reason&&e.reason.message)||'Load failed');t.classList.add('show');t.style.color='#ff8a7a';t.style.opacity='1';}});</script>
   <script type="module" src="game.js"></script>
 </body>
 </html>
