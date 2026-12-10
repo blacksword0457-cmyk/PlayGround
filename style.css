@@ -2,3 +2,16 @@
 .back-brand{border:0;padding:0;background:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}.back-arrow{display:grid;place-items:center;width:29px;height:29px;border:1px solid rgba(255,255,255,.35);border-radius:50%;font:600 24px 'Barlow Condensed';line-height:20px;color:var(--lime);background:rgba(15,22,17,.24)}.back-brand:active .back-arrow{transform:scale(.92);background:rgba(213,241,93,.18)}
 @media(max-width:700px){.topbar{height:57px;padding:0 5%}.brand{font-size:14px}.brand-mark{width:25px;height:25px}.event{font-size:8px;gap:7px;letter-spacing:1px}.event i{display:none}.icon-btn{width:30px;height:30px}.race-hud{top:73px;left:5%;right:5%}.speed-card{width:113px;padding:9px 11px}.speed-value{font-size:42px;margin:5px 0 7px}.race-stats{gap:10px;flex-direction:column;margin-top:0}.stat{gap:6px}.stat-icon{font-size:14px}.stat strong{font-size:12px}.stat small{font-size:7px}.lap-card{width:110px}.lap-caption{font-size:8px}.distance{font-size:15px}.dist-label{font-size:6px;margin-left:3px}.start-panel{left:7%;top:46%;width:250px;padding:20px 21px}.start-panel h1{font-size:55px}.start-panel p{font-size:10px}.bottomline{height:34px;padding:0 5%;font-size:7px}.bottom-center{display:none}.controls-hint{display:none}.mobile-controls.show{display:flex;bottom:49px;padding:0 5%}.control-btn.steer{width:48px;height:51px}.control-btn.gas{width:59px;height:62px}.control-btn.brake{width:49px;height:49px}.reset-btn{right:5%;bottom:119px}.finish-panel{left:7%;width:250px;padding:21px}.finish-panel h2{font-size:54px}.race-stats .stat:nth-child(2){display:none}}
 @media(min-width:701px){.mobile-controls{display:none!important}.mobile-controls.show{display:none!important}}@media(max-height:500px){.topbar{height:48px}.race-hud{top:57px}.start-panel{top:48%;padding:14px 20px}.start-panel h1{font-size:48px;margin:12px 0}.start-panel p{margin:10px 0 13px}.start-btn{height:39px}.panel-note{margin-top:9px}.bottomline{height:28px}.mobile-controls.show{bottom:34px}}
+
+[hidden]{display:none!important}
+#scene{z-index:0;pointer-events:none;touch-action:none}
+button{touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+.icon-btn,.reset-btn,.start-btn,.menu-btn{touch-action:none}
+.mobile-controls,.control-btn{touch-action:none;-webkit-user-select:none;user-select:none}
+.pause-panel{position:absolute;z-index:6;left:50%;top:50%;transform:translate(-50%,-50%);width:min(330px,84vw);padding:26px 30px;background:linear-gradient(120deg,rgba(17,24,19,.97),rgba(17,24,19,.88));border-left:2px solid var(--lime);backdrop-filter:blur(10px);display:none}
+.pause-panel.show{display:block}
+.pause-panel h2{font:800 clamp(44px,6vw,64px)/.82 'Barlow Condensed';letter-spacing:-1px;margin:17px 0 22px}
+.pause-panel h2 em{font-style:normal;color:var(--lime)}
+.menu-btn{width:100%;margin-top:10px;padding:12px 8px;border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.04);color:var(--ink);font:700 10px 'DM Sans';letter-spacing:1.2px;cursor:pointer}
+.topbar,.mobile-controls,.start-panel,.finish-panel,.pause-panel,.reset-btn{isolation:isolate}
+
