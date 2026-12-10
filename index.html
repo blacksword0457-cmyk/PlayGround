@@ -17,6 +17,7 @@
     <header class="topbar">
       <button class="brand back-brand" id="backBtn" type="button" aria-label="Back"><span class="back-arrow">‹</span><span>DIRT<span class="brand-light">LINE</span></span></button>
       <div class="event"><span class="live-dot"></span><span>FOREST RUN</span><i></i><span>STAGE 01 / 03</span></div>
+      <button class="icon-btn" id="pauseBtn" type="button" aria-label="Pause race" hidden><span id="pauseIcon">Ⅱ</span></button>
       <button class="icon-btn" id="soundBtn" type="button" aria-label="Toggle sound"><span id="soundIcon">♪</span></button>
     </header>
     <section class="race-hud" aria-live="polite">
@@ -25,7 +26,8 @@
       <div class="lap-card"><div class="lap-caption">LAP <span id="lapNo">01</span><span class="lap-total">/ 03</span></div><div class="lap-progress"><span id="lapFill"></span><i></i></div><div class="distance"><span id="distance">0</span><small>m</small><span class="dist-label">TO FINISH</span></div></div>
     </section>
     <div class="toast" id="toast"><span>✦</span> AIR TIME <b id="airTime">0.0</b><small>s</small></div>
-    <section class="start-panel" id="startPanel"><div class="panel-kicker"><span></span> RACE READY</div><h1>FIND YOUR<br><em>FLOW.</em></h1><p>One track. Three laps. No shortcuts.</p><button class="start-btn" id="startBtn"><span>START RIDE</span><b>↗</b></button><div class="panel-note"><span>01</span> FOREST CIRCUIT <i></i> 2.4 KM</div></section>
+    <section class="start-panel" id="startPanel"><div class="panel-kicker"><span></span> RACE READY</div><h1>FIND YOUR<br><em>FLOW.</em></h1><p>One track. Three laps. No shortcuts.</p><button class="start-btn" id="startBtn" type="button"><span>START RIDE</span><b>↗</b></button><div class="panel-note"><span>01</span> FOREST CIRCUIT <i></i> 2.4 KM</div></section>
+    <section class="pause-panel" id="pausePanel" aria-label="Race paused"><div class="panel-kicker"><span></span> RACE PAUSED</div><h2>TAKE A<br><em>BREATHER.</em></h2><button class="start-btn" id="resumeBtn" type="button"><span>RESUME RIDE</span><b>↗</b></button><button class="menu-btn" id="pauseBackBtn" type="button">BACK TO MENU</button></section>
     <div class="countdown" id="countdown" aria-hidden="true"></div>
     <div class="controls-hint" id="controlsHint"><span class="keycap">W</span><span class="keycap">A</span><span class="keycap">S</span><span class="keycap">D</span><span>TO RIDE</span></div>
     <div class="mobile-controls" id="mobileControls">
